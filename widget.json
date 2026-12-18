@@ -1,0 +1,25 @@
+{
+  "v": 1,
+  "title": "note of the day",
+  "footer": "tap to open ♡",
+  "look": "cozy",
+  "start": "2026-12-18",
+  "url": "https://notethanwilson.github.io/en-404/",
+  "notes": [
+    "drink some water",
+    "you're the funniest person I know",
+    "whatever today throws at you, you've got it. and you've got me.",
+    "just checking on you. that's it. that's the note.",
+    "go outside for five minutes. bonus points if you send me a pic.",
+    "You're patient with me while I'm figuring stuff out."
+  ],
+  "cozy": {
+    "paper": "#F7F3EC",
+    "ink": "#22332B",
+    "coral": "#E1654B",
+    "lake": "#4C7A93",
+    "gold": "#E3B23C",
+    "card": "#FFFCF6"
+  },
+  "updated": "2026-12-18T02:34:42.802Z"
+}
