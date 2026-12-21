@@ -1,17 +1,22 @@
 {
   "v": 1,
-  "title": "note of the day",
-  "footer": "tap to open ♡",
+  "title": "message of the day",
+  "hiddenLine": "you've got a message!",
+  "footer": "tap again for site ♡♡♡♡",
+  "smallLine": "{date} {weekday}",
+  "photoFade": 55,
   "look": "cozy",
-  "start": "2026-12-18",
+  "start": "2026-12-20",
   "url": "https://notethanwilson.github.io/en-404/",
   "notes": [
-    "drink some water",
-    "you're the funniest person I know",
-    "whatever today throws at you, you've got it. and you've got me.",
-    "just checking on you. that's it. that's the note.",
-    "go outside for five minutes. bonus points if you send me a pic.",
-    "You're patient with me while I'm figuring stuff out."
+    "Otters hold hands while they sleep so they don't drift apart. (should be us)",
+    "The first 404 page was made at CERN, the same place the web was born.",
+    "Instant ramen was invented by Momofuku Ando in 1958, and there's a whole museum for it in Japan.",
+    "my tolerance for you is unlimited",
+    "404 is the most-sent error code in this relationship.",
+    "Matcha has caffeine, but also L-theanine, which is why it feels calmer than coffee.",
+    "Flamingos are pink because of their diet!",
+    "Give pixie an extra treat for meeee!"
   ],
   "cozy": {
     "paper": "#F7F3EC",
@@ -21,5 +26,5 @@
     "gold": "#E3B23C",
     "card": "#FFFCF6"
   },
-  "updated": "2026-12-18T02:34:42.802Z"
+  "updated": "2026-12-21T01:39:25.087Z"
 }
